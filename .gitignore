@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+logs/*.jsonl
+tests/_logs/
+models/
+.pytest_cache/
+uploads/
+*.mp4

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+openai
+langgraph
+openai-whisper
+opencv-python
+pillow
+transformers
+torch
+sentence-transformers
+chromadb
+pytest
+scenedetect
